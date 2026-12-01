@@ -1,6 +1,6 @@
 [project]
 name = "weather_bs3743"
-version = "0.1.0"
+version = "0.1.1"
 description = "something weather related"
 readme = "README.md"
 authors = [{ name = "Benjamin Szeghy", email = "bs3743@columbia.edu" }]
