@@ -1,5 +1,7 @@
 # weather_bs3743
 
+[![ci-cd](https://github.com/QMSS-G5072-2026/weather_szeghy_benjain/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/QMSS-G5072-2026/weather_szeghy_benjain/actions/workflows/ci-cd.yml)
+
 something weather related
 
 ## Installation
